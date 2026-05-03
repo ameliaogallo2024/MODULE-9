@@ -1,6 +1,6 @@
 # Module 9 Assignment: Introduction to Data Analysis with Pandas
 
-## Project Title
+
 **GlobalTech Quarterly Sales Analysis**
 
 ## Description
